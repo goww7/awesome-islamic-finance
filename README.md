@@ -51,6 +51,7 @@ A curated list of quality resources for Islamic finance: Shariah-compliant inves
 - [LaunchGood](https://www.launchgood.com/) - Muslim crowdfunding platform widely used for zakat and sadaqah distribution.
 - [National Zakat Foundation](https://nzf.org.uk/) - UK institution collecting and distributing zakat locally, with calculation guidance.
 - [Zakat Foundation of America](https://www.zakat.org/) - Zakat education and distribution, with practical guides on zakat for stocks and retirement accounts.
+- [zakat-odoo-modules](https://github.com/ridloabelian/zakat-odoo-modules) - Open-source Odoo 18–20 ERP modules for zakat institutions covering PSAK 109 accounting, 8 Asnaf distribution, and Had Kifayah calculation.
 
 ## Sukuk & Fixed Income
 
